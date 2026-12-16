@@ -216,5 +216,5 @@ parts:
       handout: slides/lec27-handout.pdf
     - exam: Final Exam
       date: 12/16
-      # pdf: final.pdf  # 시험 후 업로드
+      pdf: final.pdf
       coverage: Lectures 14 - 26
