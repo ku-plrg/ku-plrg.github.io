@@ -1,5 +1,25 @@
 # topics: research topics, in any order (shown in a fixed order). keys: spec, analysis, synthesis, security
 # selected: true shows the paper under "Selected Publications" on the home page (6 papers, newest first)
+# year: journal papers go under the online-publication year until they get a volume/issue, then under the year of that issue
+2027:
+
+  - title: "Selective Feature-Sensitive Coverage for Conformance Testing of Programming Languages"
+    doi: 10.1145/3808231
+    authors:
+      - name: Kanguk Lee
+      - name: Seunghwan Kim
+      - name: Jihyeok Park
+        corr: true
+      - name: Sukyoung Ryu
+        corr: true
+    topics: [synthesis, spec]
+    target:
+      name: TOSEM
+      detail: Transactions on Software Engineering and Methodology - vol. 36, issue 1, no. 34, pp. 1-32
+      url: https://dl.acm.org/journal/tosem
+    materials:
+      pdf: /assets/data/publication/tosem26-lee-jestfs.pdf
+
 2026:
 
   - title: "Detecting JavaScript Libraries on the Web using Property-Order Graphs"
@@ -71,24 +91,6 @@
       report: /assets/data/publication/sas26-ko-synpeg-report.pdf
       slides: /assets/data/slides/2026/sas26-ko-synpeg-slides.pdf
       artifact: https://zenodo.org/records/21330079
-
-  - title: "Selective Feature-Sensitive Coverage for Conformance Testing of Programming Languages"
-    doi: 10.1145/3808231
-    authors:
-      - name: Kanguk Lee
-      - name: Seunghwan Kim
-      - name: Jihyeok Park
-        corr: true
-      - name: Sukyoung Ryu
-        corr: true
-    topics: [synthesis, spec]
-    target:
-      name: TOSEM
-      detail: Transactions on Software Engineering and Methodology
-      url: https://dl.acm.org/journal/tosem
-    # TODO: just accepted -- update doi/pdf/volume info once officially published
-    materials:
-      pdf: /assets/data/publication/tosem26-lee-jestfs.pdf
 
 2025:
   - title: "Verification and Classification of Exploits for Node.js Vulnerabilities"
@@ -233,6 +235,21 @@
       slides: /assets/data/slides/2022/fse22-jsaver-slides.pdf
       repo: https://github.com/kaist-plrg/jsaver
 
+  - title: A Survey of Parametric Static Analysis
+    doi: 10.1145/3464457
+    authors:
+      - name: Jihyeok Park
+      - name: Hongki Lee
+      - name: Sukyoung Ryu
+    co-first: 2
+    topics: [analysis]
+    target:
+      name: CSUR
+      detail: ACM Computing Surveys - vol. 54, issue 7, no. 149, pp. 1-37
+      url: https://dl.acm.org/journal/csur
+    materials:
+      pdf: /assets/data/publication/csur21-park-psa.pdf
+
   - title: Filling the Gap between the JavaScript Language Specification and
       Tools using the JISET Family
     authors:
@@ -251,21 +268,6 @@
       slides-3: /assets/data/slides/2022/pldi22-tutorial-3.pdf
 
 2021:
-  - title: A Survey of Parametric Static Analysis
-    doi: 10.1145/3464457
-    authors:
-      - name: Jihyeok Park
-      - name: Hongki Lee
-      - name: Sukyoung Ryu
-    co-first: 2
-    topics: [analysis]
-    target:
-      name: CSUR
-      detail: ACM Computing Surveys - vol. 54, issue 7, no. 149, pp. 1-37
-      url: https://dl.acm.org/journal/csur
-    materials:
-      pdf: /assets/data/publication/csur21-park-psa.pdf
-
   - title: "JSTAR: JavaScript Specification Type Analyzer using Refinement"
     doi: 10.1109/ASE51524.2021.9678781
     authors:
